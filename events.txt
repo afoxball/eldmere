@@ -1,0 +1,6 @@
+# One event per line. Do not use | inside the text itself.
+# Format: row|col|name|description|choiceA|choiceB|resultA|resultB
+# Results: GOLD:10  HEALTH:-5  ITEM:Rope  NONE
+1|6|Hassim's Well|An old man waves you over to the well. "The road ahead is rough, traveler."|Listen to his story|Take the rope he offers|GOLD:10|ITEM:Rope
+3|7|Relic of the Spring|A small stone relic glows in the grass near the old path.|Pick up the relic|Leave it alone|ITEM:Relic of the Spring|NONE
+6|8|Broken Bridge|The wooden bridge is split, and the gap looks wide.|Step carefully across|Search the bank for supplies|HEALTH:-5|GOLD:5
